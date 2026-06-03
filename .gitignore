@@ -1,0 +1,12 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Local data/Temporary files
+temp.pdf
+chroma_db/
+.DS_Store
